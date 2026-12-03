@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>СтройДом — Строительство каркасных домов под ключ</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Шапка -->
+  <header class="header">
+    <div class="container header__container">
+      <a href="#" class="logo">СтройДом</a>
+
+      <!-- Навигация для ПК -->
+      <nav class="nav">
+        <ul class="nav__list">
+          <li><a href="#catalog" class="nav__link">Каталог</a></li>
+          <li><a href="#gallery" class="nav__link">Галерея</a></li>
+          <li><a href="#privileges" class="nav__link">Привилегии</a></li>
+          <li><a href="#news" class="nav__link">Новости</a></li>
+        </ul>
+      </nav>
+
+      <!-- Кнопка для ПК -->
+      <div class="header__actions">
+        <button type="button" class="btn btn--primary" data-modal-open>Рассчитать дом</button>
+      </div>
+
+      <!-- Кнопка бургер-меню для Планшета и Телефона -->
+      <button type="button" class="burger" id="burgerBtn" aria-label="Открыть меню">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <!-- Выпадающее меню (Планшет и Телефон) -->
+    <div class="mobile-menu" id="mobileMenu">
+      <div class="mobile-menu__overlay" id="menuOverlay"></div>
+      <div class="mobile-menu__panel">
+        <div class="mobile-menu__top">
+          <span class="logo">СтройДом</span>
+          <button type="button" class="mobile-menu__close" id="closeMenuBtn" aria-label="Закрыть меню">&times;</button>
+        </div>
+        <ul class="mobile-menu__list">
+          <li><a href="#catalog" class="mobile-menu__link">Каталог</a></li>
+          <li><a href="#gallery" class="mobile-menu__link">Галерея</a></li>
+          <li><a href="#privileges" class="mobile-menu__link">Привилегии</a></li>
+          <li><a href="#news" class="mobile-menu__link">Новости</a></li>
+        </ul>
+        <div class="mobile-menu__bottom">
+          <button type="button" class="btn btn--primary btn--full" data-modal-open>Рассчитать дом</button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main class="main">
+    <!-- Баннер -->
+    <section class="hero">
+      <div class="container hero__container">
+        <div class="hero__content">
+          <h1 class="hero__title">Строительство каркасных домов под ключ</h1>
+          <p class="hero__subtitle">Проектируем и строим тёплые дома для круглогодичного проживания с гарантией 10 лет и фиксированной сметой</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Галерея -->
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <h2 class="section__title">Галерея наших домов</h2>
+        <div class="gallery__grid">
+          <div class="gallery__item"><img src="images/house-gallery-1.png" alt="Каркасный дом 1" loading="lazy"></div>
+          <div class="gallery__item"><img src="images/house-gallery-2.png" alt="Каркасный дом 2" loading="lazy"></div>
+          <div class="gallery__item"><img src="images/house-gallery-3.png" alt="Каркасный дом 3" loading="lazy"></div>
+          <div class="gallery__item"><img src="images/house-gallery-4.png" alt="Каркасный дом 4" loading="lazy"></div>
+          <div class="gallery__item"><img src="images/house-gallery-5.png" alt="Каркасный дом 5" loading="lazy"></div>
+          <div class="gallery__item"><img src="images/house-gallery-6.png" alt="Каркасный дом 6" loading="lazy"></div>
+        </div>
+      </div>
+    </section>
+    <!-- Проекты -->
+    <section class="section projects" id="catalog">
+      <div class="container">
+        <h2 class="section__title">Проекты домов под строительство</h2>
+        <div class="projects__grid">
+          <!-- Карточка 1 -->
+          <article class="project-card">
+            <img src="images/house-card-1.jpeg" alt="Проект дома 100" class="project-card__img">
+            <div class="project-card__body">
+              <h3 class="project-card__title">Проект дома 100</h3>
+              <ul class="project-card__specs">
+                <li>Этажность: Двухэтажный</li>
+                <li>Технология: Каркасная</li>
+                <li>Размер: 8 × 8</li>
+              </ul>
+              <button type="button" class="project-card__link" data-modal-open data-project="Проект дома 100">Подробнее о проекте...</button>
+            </div>
+          </article>
+
+          <!-- Карточка 2 -->
+          <article class="project-card">
+            <img src="images/house-card-2.jpeg" alt="Проект дома 101" class="project-card__img">
+            <div class="project-card__body">
+              <h3 class="project-card__title">Проект дома 101</h3>
+              <ul class="project-card__specs">
+                <li>Этажность: Одноэтажный</li>
+                <li>Технология: Каркасная</li>
+                <li>Размер: 20 × 11</li>
+              </ul>
+              <button type="button" class="project-card__link" data-modal-open data-project="Проект дома 101">Подробнее о проекте...</button>
+            </div>
+          </article>
+
+          <!-- Карточка 3 -->
+          <article class="project-card project-card--accent">
+            <div class="project-card__body project-card__body--accent">
+              <h3 class="project-card__title">Посмотрите все дома в нашем каталоге каркасных домов</h3>
+              <button type="button" class="project-card__link" data-modal-open data-project="Каталог каркасных домов">Подробнее о проектах...</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Привилегии -->
+    <section class="section privileges" id="privileges">
+      <div class="container">
+        <h2 class="section__title">Привилегии для заказчиков</h2>
+        <div class="privileges__grid">
+          <div class="privilege-card">
+            <img src="images/shield-check.svg" alt="Гарантия" class="privilege-card__icon">
+            <h3 class="privilege-card__title">Гарантия</h3>
+            <p class="privilege-card__text">Дома "под ключ" с расширенной гарантией в 10 лет</p>
+          </div>
+          <div class="privilege-card">
+            <img src="images/contract.svg" alt="Работа по договору" class="privilege-card__icon">
+            <h3 class="privilege-card__title">Работа по договору</h3>
+            <p class="privilege-card__text">Все этапы указываем в договоре и подписываем только после вашего подробного изучения</p>
+          </div>
+          <div class="privilege-card">
+            <img src="images/calculator.svg" alt="Фиксированная смета" class="privilege-card__icon">
+            <h3 class="privilege-card__title">Фиксированная смета</h3>
+            <p class="privilege-card__text">Мы вписываем сметы в договор и больше не имеем возможности его изменить, для вашей безопасности</p>
+          </div>
+          <div class="privilege-card">
+            <img src="images/helmet.svg" alt="Независимый технический надзор" class="privilege-card__icon">
+            <h3 class="privilege-card__title">Независимый технический надзор</h3>
+            <p class="privilege-card__text">Все этапы работ контролирует независимый технический специалист</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Переход на регистрацию-->
+    <section class="section cta">
+      <div class="container">
+        <div class="cta__box">
+          <div class="cta__content">
+            <h2 class="cta__title">Давно мечтали о доме?</h2>
+            <p class="cta__text">Оставьте контактные данные. Мы свяжемся с вами и вместе рассчитаем стоимость дома вашей мечты!</p>
+            <button type="button" class="btn btn--primary btn--cta" data-modal-open>Рассчитать стоимость дома</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Новости -->
+    <section class="section news" id="news">
+      <div class="container">
+        <h2 class="section__title">Будьте в курсе<br>последних новостей</h2>
+        <div class="news__grid">
+          <article class="news-card">
+            <img src="images/house-news-1.jpeg" alt="Ипотека от 6,5%" class="news-card__img">
+            <div class="news-card__body">
+              <h3 class="news-card__title">Ипотека от 6,5% на дома в Москве и Московской области</h3>
+              <time class="news-card__date" datetime="2026-10-29">29.10.2026</time>
+            </div>
+          </article>
+          <article class="news-card">
+            <img src="images/house-news-2.jpeg" alt="Строительство домов в Москве и МО" class="news-card__img">
+            <div class="news-card__body">
+              <h3 class="news-card__title">Строительство домов в Москве и МО с расширенной гарантией до 10 лет</h3>
+              <time class="news-card__date" datetime="2026-10-29">29.10.2026</time>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Подвал -->
+  <footer class="footer">
+    <div class="container footer__container">
+      <a href="#" class="logo footer__logo">СтройДом</a>
+
+      <nav class="footer__nav">
+        <ul class="footer__list">
+          <li><a href="#catalog" class="footer__link">Каталог</a></li>
+          <li><a href="#gallery" class="footer__link">Галерея</a></li>
+          <li><a href="#privileges" class="footer__link">Привилегии</a></li>
+          <li><a href="#news" class="footer__link">Новости</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__contacts">
+        <div class="footer__contact-row">
+          <span class="footer__label">Тел</span>
+          <a href="tel:+79856349845" class="footer__value">+7 (985) 634-98-45</a>
+        </div>
+        <div class="footer__contact-row">
+          <span class="footer__label">Почта</span>
+          <a href="mailto:msk@StroiDom.ru" class="footer__value">msk@StroiDom.ru</a>
+        </div>
+        <div class="footer__contact-row">
+          <span class="footer__label">Адрес</span>
+          <span class="footer__value">г. Москва, Покровский Бульвар, д 4/17 стр. 5</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Форма заявки -->
+  <div class="modal" id="callbackModal" aria-hidden="true">
+    <div class="modal__overlay" id="modalOverlay"></div>
+    <div class="modal__content">
+      <button type="button" class="modal__close" id="closeModalBtn" aria-label="Закрыть">&times;</button>
+      <h3 class="modal__title">Оставить заявку</h3>
+      <p class="modal__subtitle" id="modalSubtitle">Мы перезвоним вам в течение 15 минут и ответим на все вопросы.</p>
+      <form class="modal__form" id="callbackForm">
+        <input type="text" class="modal__input" name="name" placeholder="Ваше имя" required>
+        <input type="tel" class="modal__input" name="phone" placeholder="+7 (___) ___-__-__" required>
+        <button type="submit" class="btn btn--primary btn--full">Отправить заявку</button>
+      </form>
+      <div class="modal__success" id="modalSuccess" hidden>
+        <h4>Заявка успешно отправлена!</h4>
+        <p>Наш менеджер скоро свяжется с вами.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
